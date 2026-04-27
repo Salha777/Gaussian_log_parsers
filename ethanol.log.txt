@@ -1,0 +1,36 @@
+ethanol.log
+                         Standard orientation:                         
+ ---------------------------------------------------------------------
+ Center     Atomic      Atomic             Coordinates (Angstroms)
+ Number     Number       Type             X           Y           Z
+ ---------------------------------------------------------------------
+      1          6           0        1.223954   -0.222772    0.000006
+      2          1           0        2.075297    0.462798   -0.000041
+      3          1           0        1.293523   -0.858786   -0.886452
+      4          1           0        1.293537   -0.858686    0.886529
+      5          6           0       -0.082231    0.549339   -0.000004
+      6          1           0       -0.138533    1.194568   -0.886751
+      7          1           0       -0.138565    1.194628    0.886698
+      8          8           0       -1.156620   -0.398742   -0.000007
+      9          1           0       -1.982636    0.096008    0.000059
+ ---------------------------------------------------------------------
+ Rotational constants (GHZ):     35.0673459      9.3092456      8.1039916
+ End of G2Drv Frequency-dependent properties file   721 does not exist.
+ End of G2Drv Frequency-dependent properties file   722 does not exist.
+ End of Minotr Frequency-dependent properties file   721 does not exist.
+ End of Minotr Frequency-dependent properties file   722 does not exist.
+ Frequencies --   247.8054               279.1999               417.0213
+ Frequencies --   823.6765               895.7113              1030.5683
+ Frequencies --  1095.1504              1177.1952              1272.0822
+ Frequencies --  1298.7014              1400.8034              1456.8981
+ Frequencies --  1472.7729              1490.7850              1526.1007
+ Frequencies --  2978.3469              3003.5127              3026.6351
+ Zero-point correction=                           0.079519 (Hartree/Particle)
+ Thermal correction to Energy=                    0.083836
+ Thermal correction to Enthalpy=                  0.084780
+ Thermal correction to Gibbs Free Energy=         0.054103
+ Sum of electronic and zero-point Energies=           -155.015262
+ Sum of electronic and thermal Energies=              -155.010945
+ Sum of electronic and thermal Enthalpies=            -155.010001
+ Sum of electronic and thermal Free Energies=         -155.040678
+ 

@@ -1,0 +1,83 @@
+
+echo aa-1+4+5+.log;
+grep D38 aa-1+4+5+.log | grep DE;
+grep D41 aa-1+4+5+.log | grep DE;
+grep D47 aa-1+4+5+.log | grep DE;
+grep D53 aa-1+4+5+.log | grep DE;
+grep D63 aa-1+4+5+.log | grep DE;
+grep D72 aa-1+4+5+.log | grep DE;
+grep D78 aa-1+4+5+.log | grep DE;
+
+echo aa-1+4+5-.log;
+grep D38 aa-1+4+5-.log | grep DE;
+grep D41 aa-1+4+5-.log | grep DE;
+grep D47 aa-1+4+5-.log | grep DE;
+grep D53 aa-1+4+5-.log | grep DE;
+grep D63 aa-1+4+5-.log | grep DE;
+grep D72 aa-1+4+5-.log | grep DE;
+grep D78 aa-1+4+5-.log | grep DE;
+
+echo aa-1+4+5a.log;
+grep D38 aa-1+4+5a.log | grep DE;
+grep D41 aa-1+4+5a.log | grep DE;
+grep D47 aa-1+4+5a.log | grep DE;
+grep D53 aa-1+4+5a.log | grep DE;
+grep D63 aa-1+4+5a.log | grep DE;
+grep D72 aa-1+4+5a.log | grep DE;
+grep D78 aa-1+4+5a.log | grep DE;
+
+echo aa-1+4-5+.log;
+grep D38 aa-1+4-5+.log | grep DE;
+grep D41 aa-1+4-5+.log | grep DE;
+grep D47 aa-1+4-5+.log | grep DE;
+grep D53 aa-1+4-5+.log | grep DE;
+grep D63 aa-1+4-5+.log | grep DE;
+grep D72 aa-1+4-5+.log | grep DE;
+grep D78 aa-1+4-5+.log | grep DE;
+
+echo aa-1+4-5a.log;
+grep D38 aa-1+4-5a.log | grep DE;
+grep D41 aa-1+4-5a.log | grep DE;
+grep D47 aa-1+4-5a.log | grep DE;
+grep D53 aa-1+4-5a.log | grep DE;
+grep D63 aa-1+4-5a.log | grep DE;
+grep D72 aa-1+4-5a.log | grep DE;
+grep D78 aa-1+4-5a.log | grep DE;
+
+echo aa-1+4a5+.log;
+grep D38 aa-1+4a5+.log | grep DE;
+grep D41 aa-1+4a5+.log | grep DE;
+grep D47 aa-1+4a5+.log | grep DE;
+grep D53 aa-1+4a5+.log | grep DE;
+grep D63 aa-1+4a5+.log | grep DE;
+grep D72 aa-1+4a5+.log | grep DE;
+grep D78 aa-1+4a5+.log | grep DE;
+
+echo aa-1+4a5-.log;
+grep D38 aa-1+4a5-.log | grep DE;
+grep D41 aa-1+4a5-.log | grep DE;
+grep D47 aa-1+4a5-.log | grep DE;
+grep D53 aa-1+4a5-.log | grep DE;
+grep D63 aa-1+4a5-.log | grep DE;
+grep D72 aa-1+4a5-.log | grep DE;
+grep D78 aa-1+4a5-.log | grep DE;
+
+echo aa-1+4a5a.log;
+grep D38 aa-1+4a5a.log | grep DE;
+grep D41 aa-1+4a5a.log | grep DE;
+grep D47 aa-1+4a5a.log | grep DE; 
+grep D53 aa-1+4a5a.log | grep DE;
+grep D63 aa-1+4a5a.log | grep DE;
+grep D72 aa-1+4a5a.log | grep DE;
+grep D78 aa-1+4a5a.log | grep DE;
+
+echo proto-cbg+--.log;
+grep D38 proto-cbg+--.log | grep DE;
+grep D41 proto-cbg+--.log | grep DE;
+grep D47 proto-cbg+--.log | grep DE;
+grep D53 proto-cbg+--.log | grep DE;
+grep D63 proto-cbg+--.log | grep DE;
+grep D72 proto-cbg+--.log | grep DE;
+grep D78 proto-cbg+--.log | grep DE;
+
+exit 

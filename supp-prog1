@@ -1,0 +1,18 @@
+
+read logfile;
+(echo $logfile;
+tac $logfile | grep -B50 'Standard orientation' -m1 | tac) > output.txt;
+
+grep Freq $logfile | head -n4 > output1.txt;
+grep -A5 correction $logfile > output2.txt;
+
+cat output.txt output1.txt output2.txt > $logfile.txt
+
+echo *.log;
+
+APP=g03_fingeomsymb.plx
+FILE=ethanol1.log 
+
+$APP > ${FILE}.xyz
+exit 
+

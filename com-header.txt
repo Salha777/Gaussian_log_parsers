@@ -1,0 +1,9 @@
+%nproc=4
+%mem=4gb
+%chk=ethanol.chk
+#p b3lyp/6-311g(d,p) 6d opt freq scrf=(pcm,solvent=water)
+
+Title Card Required
+
+0 1
+

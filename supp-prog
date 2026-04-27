@@ -1,0 +1,13 @@
+
+read logfile;
+(echo $logfile;
+tac $logfile | grep -B15 'Standard orientation' -m1 | tac) > output.txt; #change -B50 to -B(No. of atoms)
+
+grep Freq $logfile | head  > output1.txt;
+grep -A5 correction $logfile > output2.txt;
+
+cat output.txt output1.txt output2.txt > $logfile.txt
+
+echo *.log;
+exit 
+

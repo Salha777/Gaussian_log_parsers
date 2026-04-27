@@ -1,0 +1,10 @@
+ End of G2Drv Frequency-dependent properties file   721 does not exist.
+ End of G2Drv Frequency-dependent properties file   722 does not exist.
+ End of Minotr Frequency-dependent properties file   721 does not exist.
+ End of Minotr Frequency-dependent properties file   722 does not exist.
+ Frequencies --   247.8054               279.1999               417.0213
+ Frequencies --   823.6765               895.7113              1030.5683
+ Frequencies --  1095.1504              1177.1952              1272.0822
+ Frequencies --  1298.7014              1400.8034              1456.8981
+ Frequencies --  1472.7729              1490.7850              1526.1007
+ Frequencies --  2978.3469              3003.5127              3026.6351
